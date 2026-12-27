@@ -85,3 +85,7 @@ python -X utf8 skills/ai-collab/scripts/test_clients.py
 ```
 
 只在 Windows 10 上测试过。
+
+## 许可证
+
+[MIT](LICENSE)：可以自由使用和修改，保留署名即可。
